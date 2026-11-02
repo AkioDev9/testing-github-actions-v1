@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at_utc": "2026-10-26T15:21:09.131964Z",
-    "seed": 5400631,
+    "generated_at_utc": "2026-11-02T18:39:51.114490Z",
+    "seed": 9413556,
     "events": 2000
   },
   "stats": {
     "counts": {
-      "ok": 1915,
-      "error": 85,
-      "error_rate": 0.0425
+      "ok": 1912,
+      "error": 88,
+      "error_rate": 0.044
     },
     "duration_ms": {
-      "avg": 252.43,
+      "avg": 250.96,
       "min": 50,
       "max": 450
     },
@@ -19,11 +19,11 @@
       "categories": [
         [
           "search",
-          351
+          356
         ],
         [
-          "support",
-          344
+          "payments",
+          350
         ],
         [
           "profile",
@@ -32,16 +32,16 @@
       ],
       "regions": [
         [
-          "AF",
-          355
-        ],
-        [
-          "SA",
-          351
+          "OC",
+          356
         ],
         [
           "NA",
-          348
+          346
+        ],
+        [
+          "SA",
+          334
         ]
       ]
     }
