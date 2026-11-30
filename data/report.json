@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at_utc": "2026-11-23T20:26:25.132657Z",
-    "seed": 8958465,
+    "generated_at_utc": "2026-11-30T21:34:45.343387Z",
+    "seed": 1674091,
     "events": 2000
   },
   "stats": {
     "counts": {
-      "ok": 1913,
-      "error": 87,
-      "error_rate": 0.0435
+      "ok": 1930,
+      "error": 70,
+      "error_rate": 0.035
     },
     "duration_ms": {
-      "avg": 248.19,
+      "avg": 251.5,
       "min": 50,
       "max": 450
     },
     "top": {
       "categories": [
         [
+          "profile",
+          354
+        ],
+        [
           "search",
-          367
+          346
         ],
         [
           "orders",
-          342
-        ],
-        [
-          "support",
           331
         ]
       ],
       "regions": [
         [
-          "NA",
-          360
-        ],
-        [
-          "EU",
-          347
+          "AS",
+          365
         ],
         [
           "OC",
-          339
+          355
+        ],
+        [
+          "EU",
+          340
         ]
       ]
     }
