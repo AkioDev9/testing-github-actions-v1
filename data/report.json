@@ -1,47 +1,47 @@
 {
   "meta": {
-    "generated_at_utc": "2026-12-07T22:01:00.768555Z",
-    "seed": 8629453,
+    "generated_at_utc": "2026-12-15T05:27:18.385611Z",
+    "seed": 2931991,
     "events": 2000
   },
   "stats": {
     "counts": {
-      "ok": 1922,
-      "error": 78,
-      "error_rate": 0.039
+      "ok": 1933,
+      "error": 67,
+      "error_rate": 0.0335
     },
     "duration_ms": {
-      "avg": 250.44,
+      "avg": 248.88,
       "min": 50,
       "max": 450
     },
     "top": {
       "categories": [
         [
-          "support",
-          348
+          "profile",
+          384
         ],
         [
           "auth",
-          341
+          340
         ],
         [
           "payments",
-          338
+          333
         ]
       ],
       "regions": [
         [
-          "NA",
-          371
-        ],
-        [
           "AS",
-          338
+          354
         ],
         [
           "EU",
-          333
+          343
+        ],
+        [
+          "OC",
+          341
         ]
       ]
     }
